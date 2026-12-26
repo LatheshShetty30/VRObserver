@@ -6,8 +6,9 @@ records `.mp4` and takes screenshots.
 It is simpler than the Unity app: no grid, sidebar, settings screen or per-headset record button, and no
 automatic search for headsets that start after it. It asks every headset for full quality.
 
-**Tested on:** Windows 11 with Python 3.15, against the simulated headset on the same PC. It has not been tested
-with a real headset over Wi-Fi, or on macOS or Linux.
+**Tested on:** Windows 11 with Python 3.15, against the simulated headset on the same PC and a Quest 3S over
+Wi-Fi (one headset, 1280 x 720 at 30 fps, 45 seconds). Several real headsets, long sessions, macOS and Linux are
+untested.
 
 ## 1. Install
 
@@ -61,8 +62,8 @@ Options:
 | `--key <key>` | Pairing key |
 | `--auto 30` | No windows: record 30 seconds, take a screenshot, quit |
 
-The picture starts choppy and reaches 30 fps after about 20 seconds, as the headset raises its rate. Wait for
-that before recording something important.
+The picture can start choppy while the headset raises its rate: up to about 20 seconds with the simulated
+headset, about 5 with a Quest 3S. Wait for it to smooth out before recording something important.
 
 ## 4. Build a standalone .exe (optional)
 
