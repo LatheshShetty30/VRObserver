@@ -8,3 +8,4 @@ Builds/
 *.sln
 # Holds the pairing key
 **/Assets/VRObserver/Resources/VRObserverStreamerSettings.asset*
+**/.utmp/

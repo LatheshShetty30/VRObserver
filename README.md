@@ -13,6 +13,7 @@ Pick a headset, view it fullscreen, take screenshots and record to disk.
 |---|---|
 | `Packages/com.vrobserver.streaming` | Unity package you add to your VR game, with the setup tool |
 | `ObserverApp` | Unity project of the desktop observer (and a simulated headset for testing) |
+| `TestGame` | Small VR game for testing on PCVR and standalone Quest |
 | `Builds` | Where builds are written (not in the repository) |
 
 Requires Unity 6000.3 and Windows for the observer.
@@ -67,6 +68,16 @@ DemoHeadset.exe -name Bravo
 ```
 
 On the observer PC the demo reads the pairing key by itself. Elsewhere pass `-key <key>`.
+
+## Try it on a headset
+
+`TestGame` is a small room with head tracking, controller markers and a clock. Run the observer once first:
+the build copies its pairing key into the test game. Then open `TestGame` in Unity and use:
+
+- **Tools > VR Test > Build PCVR (Windows)**: writes `Builds/PCVR/VRTest.exe`. Start Quest Link (or your
+  OpenXR runtime), then run it.
+- **Tools > VR Test > Build standalone (Quest APK)**: writes `Builds/Quest/VRTest.apk`. Install it with
+  `adb install -r Builds/Quest/VRTest.apk`.
 
 ## Network
 
