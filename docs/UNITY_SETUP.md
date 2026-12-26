@@ -27,7 +27,7 @@ Unity also installs `com.unity.webrtc` 3.0.0, which the package depends on. Wait
 check that the Console has no errors.
 
 To add it from GitHub instead, use **Add package from git URL** with
-`https://github.com/LatheshShetty30/VRObserver.git?path=/Packages/com.vrobserver.streaming` (untested).
+`https://github.com/LatheshShetty30/VRObserver.git?path=/Packages/com.vrobserver.streaming`.
 
 ## 2. Open the tool and paste the pairing key
 
