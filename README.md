@@ -13,8 +13,14 @@ Pick a headset, view it fullscreen, take screenshots and record to disk.
 |---|---|
 | `Packages/com.vrobserver.streaming` | Unity package you add to your VR game, with the setup tool |
 | `ObserverApp` | Unity project of the desktop observer (and a simulated headset for testing) |
+| `tools` | Python observer and headset checker (no Unity) |
 | `TestGame` | Small VR game for testing on PCVR and standalone Quest |
 | `Builds` | Where builds are written (not in the repository) |
+
+**Guides:** [set up your Unity game](docs/UNITY_SETUP.md) · [observer user manual](docs/OBSERVER_MANUAL.md) ·
+[recording](docs/RECORDING.md) · [build the observer with Unity](docs/BUILD_OBSERVER_UNITY.md) ·
+[build without Unity](docs/BUILD_OBSERVER_PYTHON.md) · [custom observer](docs/CUSTOM_OBSERVER.md) ·
+[all manuals](docs/README.md)
 
 Requires Unity 6000.3 and Windows for the observer.
 
