@@ -1,0 +1,80 @@
+.app { flex-grow: 1; background-color: rgb(11, 14, 19); color: rgb(214, 222, 232); font-size: 13px; }
+.app Label { color: rgb(214, 222, 232); margin: 0; padding: 0; }
+.app .muted { color: rgb(126, 139, 156); font-size: 12px; }
+.app .h1 { font-size: 17px; -unity-font-style: bold; letter-spacing: 2px; }
+.app .h2 { font-size: 16px; -unity-font-style: bold; margin-bottom: 8px; }
+.app .bold { -unity-font-style: bold; }
+
+.topbar { flex-direction: row; align-items: center; height: 54px; flex-shrink: 0; padding: 0 14px; background-color: rgb(18, 23, 31); border-bottom-width: 1px; border-bottom-color: rgb(37, 46, 60); }
+.topbar > * { margin-right: 12px; }
+.app .topbar > .h1, .app .topbar > .pill { margin-right: 18px; }
+.spacer { flex-grow: 1; }
+.pill { padding: 3px 10px; border-radius: 10px; background-color: rgb(29, 37, 49); }
+.app .searching { color: rgb(72, 187, 255); }
+
+.app .unity-button { margin: 0 3px; padding: 5px 12px; border-width: 1px; border-color: rgb(52, 64, 82); border-radius: 5px; background-color: rgb(29, 37, 49); color: rgb(214, 222, 232); }
+.app .unity-button:hover { background-color: rgb(42, 54, 72); border-color: rgb(72, 187, 255); }
+.app .unity-button:active { background-color: rgb(24, 92, 138); }
+.app .unity-button:disabled { opacity: 0.4; }
+.app .unity-button.primary { background-color: rgb(24, 106, 163); border-color: rgb(72, 187, 255); }
+.app .unity-button.danger { border-color: rgb(140, 56, 62); }
+.app .unity-button.recording { background-color: rgb(170, 40, 48); border-color: rgb(255, 92, 100); color: white; }
+.app .unity-button.small { padding: 2px 8px; font-size: 11px; }
+
+.app .unity-base-text-field__input { background-color: rgb(14, 18, 25); border-color: rgb(52, 64, 82); border-radius: 5px; color: rgb(230, 236, 244); padding: 4px 8px; }
+.app .unity-base-field__label { color: rgb(160, 172, 190); min-width: 130px; }
+.app .unity-text-element--inner-input-field-component { color: rgb(230, 236, 244); }
+
+.body { flex-direction: row; flex-grow: 1; min-height: 0; }
+.sidebar { width: 260px; flex-shrink: 0; padding: 10px; background-color: rgb(15, 19, 26); border-right-width: 1px; border-right-color: rgb(37, 46, 60); }
+.row { flex-direction: row; align-items: center; }
+.grow { flex-grow: 1; flex-shrink: 1; min-width: 0; }
+.list { flex-grow: 1; margin: 8px 0; }
+.item { flex-direction: row; align-items: center; padding: 7px 8px; margin-bottom: 4px; border-radius: 6px; border-width: 1px; border-color: rgba(0, 0, 0, 0); background-color: rgb(21, 27, 36); }
+.item:hover { background-color: rgb(29, 37, 49); }
+.item.selected { border-color: rgb(72, 187, 255); }
+.app .clip { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.dot { width: 9px; height: 9px; border-radius: 5px; margin-right: 8px; flex-shrink: 0; background-color: rgb(110, 120, 134); }
+.dot.live { background-color: rgb(52, 211, 123); }
+.dot.connecting { background-color: rgb(250, 190, 60); }
+.dot.reconnecting { background-color: rgb(250, 135, 50); }
+.app .rec { padding: 1px 6px; border-radius: 3px; margin-left: 4px; background-color: rgb(200, 36, 46); color: white; font-size: 11px; -unity-font-style: bold; }
+
+.main { flex-grow: 1; min-width: 0; min-height: 0; }
+.grid { flex-grow: 1; padding: 6px; }
+.grid .unity-scroll-view__content-container { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.tile { margin: 5px; border-radius: 8px; border-width: 1px; border-color: rgb(37, 46, 60); background-color: rgb(18, 23, 31); overflow: hidden; }
+.tile:hover { border-color: rgb(72, 187, 255); }
+.tile.recording { border-color: rgb(235, 70, 80); }
+.picture { flex-grow: 1; background-color: black; }
+.video { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.center { position: absolute; left: 0; top: 0; right: 0; bottom: 0; align-items: center; justify-content: center; }
+.app .badge { position: absolute; left: 8px; top: 8px; }
+.tilebar { flex-direction: row; align-items: center; height: 36px; flex-shrink: 0; padding: 0 6px 0 9px; }
+
+.focus { flex-grow: 1; flex-direction: row; min-height: 0; }
+.stagecol { flex-grow: 1; min-width: 0; padding: 10px; }
+.stage { flex-grow: 1; background-color: black; border-radius: 8px; overflow: hidden; }
+.controls { flex-direction: row; align-items: center; flex-shrink: 0; padding-top: 9px; }
+.app .stats { padding-top: 8px; color: rgb(126, 139, 156); }
+.strip { width: 190px; flex-shrink: 0; padding: 10px 10px 10px 0; }
+.thumb { height: 118px; flex-shrink: 0; margin-bottom: 8px; border-radius: 6px; border-width: 2px; border-color: rgb(37, 46, 60); overflow: hidden; background-color: black; }
+.thumb.selected { border-color: rgb(72, 187, 255); }
+.app .caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 6px; background-color: rgba(0, 0, 0, 0.65); font-size: 11px; }
+
+.fullscreen { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: black; }
+.fsbar { position: absolute; left: 0; right: 0; bottom: 24px; flex-direction: row; justify-content: center; align-items: center; transition-property: opacity; transition-duration: 0.25s; }
+.fsbar > * { margin: 0 6px; }
+.app .fsname { padding: 5px 12px; border-radius: 5px; background-color: rgba(0, 0, 0, 0.7); }
+
+.modal { position: absolute; left: 0; top: 0; right: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(0, 0, 0, 0.7); }
+.card { width: 560px; max-width: 92%; padding: 20px; border-radius: 10px; border-width: 1px; border-color: rgb(52, 64, 82); background-color: rgb(20, 26, 35); }
+.card > * { margin-bottom: 8px; }
+.app .card Label.wrap { white-space: normal; }
+.actions { flex-direction: row; justify-content: flex-end; margin-top: 8px; margin-bottom: 0; }
+.helpwrap { flex-grow: 1; align-items: center; justify-content: center; }
+.app .error { color: rgb(255, 110, 118); }
+
+.toasts { position: absolute; right: 14px; bottom: 14px; width: 380px; }
+.app .toast { margin-top: 8px; padding: 9px 12px; border-radius: 6px; border-left-width: 3px; border-left-color: rgb(72, 187, 255); background-color: rgb(29, 37, 49); white-space: normal; }

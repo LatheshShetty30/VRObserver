@@ -1,0 +1,6 @@
+{
+  "name": "VRObserver.Streaming",
+  "rootNamespace": "VRObserver",
+  "references": ["Unity.WebRTC"],
+  "autoReferenced": true
+}

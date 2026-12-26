@@ -1,0 +1,7 @@
+{
+  "name": "VRObserver.App.Editor",
+  "rootNamespace": "VRObserver.App.EditorTools",
+  "references": ["VRObserver.App", "VRObserver.Streaming"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
