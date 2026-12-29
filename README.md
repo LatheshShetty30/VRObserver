@@ -1,7 +1,11 @@
-# VR Observer
+# VR Observer for Unity
 
-Watch the in-game point of view of every VR headset on your network from one Windows PC.
+**For VR games and apps made in Unity.** Add the VR Observer package to your Unity project, then watch
+the in-game point of view of every headset on your network (standalone Quest or PCVR) from one Windows PC.
 Pick a headset, view it fullscreen, take screenshots and record to disk.
+
+Made for training sessions, classes and playtests. It does not work with VR apps built in other engines,
+or with apps you cannot rebuild.
 
 ```
  Headset 1 (your game + streamer) --\
